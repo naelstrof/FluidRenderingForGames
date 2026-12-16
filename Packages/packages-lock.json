@@ -33,11 +33,11 @@
       "hash": "4dbfd8f4373b1ca578078abfeca8adb88e0bc615"
     },
     "com.naelstrof.skinnedmeshdecals": {
-      "version": "https://github.com/naelstrof/SkinnedMeshDecals.git#v12.0.0",
+      "version": "https://github.com/naelstrof/SkinnedMeshDecals.git#v12.0.3",
       "depth": 0,
       "source": "git",
       "dependencies": {},
-      "hash": "0d7b041acf9e8b63844a3fc87badece0d76e82ea"
+      "hash": "bfefe836cd8530714449f94b792762fd77e60dcb"
     },
     "com.naelstrof.splines": {
       "version": "https://github.com/naelstrof/com.naelstrof.splines.git",

@@ -140,8 +140,9 @@ Material:
     - _Color: {r: 0.49056596, g: 0.49056596, b: 0.49056596, a: 1}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
-    - _Tint: {r: 0.48095408, g: 0.5078769, b: 0.5283019, a: 0}
+    - _Tint: {r: 0.48095405, g: 0.5078768, b: 0.5283019, a: 0}
   m_BuildTextureStacks: []
+  m_AllowLocking: 1
 --- !u!114 &3568950672342188186
 MonoBehaviour:
   m_ObjectHideFlags: 11
